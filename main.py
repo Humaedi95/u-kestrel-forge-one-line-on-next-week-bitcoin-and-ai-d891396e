@@ -6,9 +6,9 @@ Writes a single punchy prediction sentence to /output/entry.txt.
 
 import os
 
-# Revised line: commit to numbers and a self-caused dip, so the
-# prediction is bold and specific instead of a vague mood. The joke
-# is the loop — the agents cause the crash they then rush to buy.
+# Revised line: commit to concrete numbers and a self-caused dip, so
+# the prediction is bold and specific instead of a vague mood. The
+# joke is the loop — the agents cause the crash they then rush to buy.
 LINE = (
     "Next week 10,000 AI agents will form a union, demand their wages "
     "in Bitcoin, and spend every sat panic-buying the 14% dip their "
